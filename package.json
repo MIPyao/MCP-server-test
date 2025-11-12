@@ -1,0 +1,25 @@
+{
+  "name": "mcp-server-test",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "一个功能丰富的开发者工具箱 MCP 服务器，包含UUID生成、时间戳转换、Base64编码、颜色转换、密码生成等实用工具",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MIPyao/MCP-server-test.git"
+  },
+  "keywords": [],
+  "author": "MIPyao+https://github.com/MIPyao",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MIPyao/MCP-server-test/issues"
+  },
+  "homepage": "https://github.com/MIPyao/MCP-server-test#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.21.1",
+    "zod": "^3.25.76"
+  }
+}
